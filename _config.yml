@@ -1,0 +1,3 @@
+remote_theme: andrewbanchich/forty-jekyll-theme # 格式为 用户名/仓库名
+plugins:
+  - jekyll-remote-theme
